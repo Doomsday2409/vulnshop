@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+body{margin:0;background:#0b1020;color:#e6e8f0;font:15px/1.55 system-ui,Segoe UI,Roboto,sans-serif}
+a{color:#8ab4ff;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{display:flex;gap:16px;align-items:center;flex-wrap:wrap;
+     padding:12px 20px;background:#131a33;border-bottom:1px solid #24305a}
+.brand{font-weight:700;font-size:18px;color:#c7d2fe}
+.search{display:flex;gap:6px;flex:1;min-width:220px}
+.search input{flex:1}
+nav{display:flex;gap:14px;font-size:14px}
+main{max-width:1000px;margin:24px auto;padding:0 16px}
+input,textarea,select{background:#0f1730;border:1px solid #2b3765;color:#e6e8f0;
+  padding:8px 10px;border-radius:8px;font:inherit;width:100%}
+button,.btn{background:#4f46e5;color:#fff;border:0;padding:9px 14px;border-radius:8px;
+  cursor:pointer;font:inherit;display:inline-block;width:auto}
+button:hover,.btn:hover{background:#6366f1;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.card{background:#131a33;border:1px solid #24305a;border-radius:14px;padding:14px}
+.thumb{height:90px;border-radius:10px;display:grid;place-items:center;
+  font-size:34px;font-weight:700;color:#fff6}
+.price{color:#4ade80;font-weight:700}
+.muted{color:#94a3b8;font-size:13px}
+.stack{display:flex;flex-direction:column;gap:10px;max-width:560px}
+.narrow{max-width:420px}
+.row{display:flex;flex-direction:row;align-items:center;gap:8px}
+.row input{width:auto}
+.tbl{width:100%;border-collapse:collapse;margin:12px 0}
+.tbl th,.tbl td{border-bottom:1px solid #24305a;padding:8px;text-align:left;font-size:14px}
+.mini{max-width:90px}
+.comment{background:#131a33;border-left:3px solid #4f46e5;padding:10px 12px;
+  border-radius:8px;margin:10px 0;white-space:pre-wrap;word-break:break-word}
+.list{line-height:2}
+.flash{background:#123a2a;border:1px solid #1f7a53;padding:10px 12px;border-radius:8px;margin:12px 0}
+.error{background:#3a1220;border:1px solid #7a1f3d;padding:10px 12px;border-radius:8px;margin:12px 0}
+footer{border-top:1px solid #24305a;color:#64748b;font-size:12px;text-align:center;padding:18px}
+code{background:#0f1730;padding:1px 5px;border-radius:4px;font-size:12px}
